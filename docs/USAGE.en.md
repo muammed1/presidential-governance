@@ -2,7 +2,7 @@
 
 [English](USAGE.en.md) · [العربية](USAGE.ar.md) · [Installation](INSTALLATION.md)
 
-**Version 1.1.0-preview.4 is experimental.** This skill helps an agent understand a project, resolve consequential decisions, agree on a bounded plan, implement with permission, and verify the outcome. The amount of process should fit the task and use the project's existing conventions.
+**Version 1.1.0-preview.5 is experimental.** This skill helps an agent understand a project, resolve consequential decisions, agree on a bounded plan, implement with permission, and verify the outcome. The amount of process should fit the task and use the project's existing conventions.
 
 ## Install and start
 
@@ -17,6 +17,10 @@ Discovery and planning only. Do not edit files or launch other agents.
 ```
 
 This separate English guide was added after the tagged preview.4 release. It is available on the repository's current `main` branch; the existing versioned release ZIP retains its original contents and checksum. Use **Code → Download ZIP** to include the latest repository documentation.
+
+## Let the agent lead a phase
+
+Start with the outcome you want, for example “Help me build a booking app.” The agent asks about decisions such as simultaneous bookings, proposes the first deliverable and phases, and resolves where to track tasks. After you approve a phase and its Linear write scope, it finds existing issues, creates the missing tasks, and starts the first ready, authorized task. It updates progress and evidence within your grant, then prepares the next covered phase. If actual issues are required and Linear is unavailable, it shows the drafts and asks how to resolve that blocker. You can also keep tasks in your existing local plan.
 
 ## Choose your working style
 

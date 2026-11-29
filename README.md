@@ -1,6 +1,8 @@
 # Presidential Governance
 
-**1.1.0-preview.4 · Experimental preview · MIT**
+**1.1.0-preview.5 · Experimental source preview · MIT**
+
+Start with a goal. The agent leads discovery, prepares approved phase tasks in your chosen tracker, verifies the work and advances within your mandate. See [phase handoffs](references/workflow.md#lead-the-project-through-each-phase).
 
 A portable Agent Skill for sustained project work: understand the problem, resolve consequential decisions, agree on a bounded plan, implement with permission, and verify the result. Work scales to the task and reuses the project's existing process.
 
@@ -10,7 +12,7 @@ This is an instruction skill, not an approval authentication service or a securi
 
 ## Download and install
 
-Download the [versioned preview ZIP](https://github.com/muammed1/presidential-governance/releases/download/v1.1.0-preview.4/presidential-governance-1.1.0-preview.4.zip), or download this repository using **Code → Download ZIP**, extract it, and locate the folder containing `SKILL.md`. Install the **whole folder** as `presidential-governance`, following the [installation guide](docs/INSTALLATION.md). A source checkout can have a different directory name; the installed folder should use the skill name.
+For preview.5 select **Code → Download ZIP** on main. For the older tagged preview.4, download the [versioned preview ZIP](https://github.com/muammed1/presidential-governance/releases/download/v1.1.0-preview.4/presidential-governance-1.1.0-preview.4.zip). Extract the selected archive and locate the folder containing `SKILL.md`. Install the **whole folder** as `presidential-governance`, following the [installation guide](docs/INSTALLATION.md). A source checkout can have a different directory name; the installed folder should use the skill name.
 
 For Codex, user skills live in `~/.agents/skills`. Installation does not grant permission to edit projects or launch agents. The skill itself needs no Python, Git, Linear account, paid service, or other skill. Python 3.10+ is needed only for the optional local checks. [Official OpenAI skill documentation](https://learn.chatgpt.com/docs/build-skills).
 
@@ -92,4 +94,4 @@ This preview does not provide a scheduler, fleet/model routing, concurrent share
 
 Contributions are welcome through **fork → branch → pull request → maintainer review → merge**. You do not need direct write access to propose a change. See [CONTRIBUTING](CONTRIBUTING.md) for the steps and [Maintaining this project](docs/MAINTAINING.md) for the owner's review/release workflow. New documentation on `main` does not replace an already published release archive.
 
-Read [CONTRIBUTING](CONTRIBUTING.md), [CHANGELOG](CHANGELOG.md), [compatibility evidence](references/compatibility.md) and [source/attribution notes](references/upstream-review.md). Original content is [MIT licensed](LICENSE); optional external sources retain their own terms. This public candidate adds documentation and checkout-compatible test support to preview.4; core skill instructions, references, templates, helper and behavioral evidence are unchanged.
+Read [CONTRIBUTING](CONTRIBUTING.md), [CHANGELOG](CHANGELOG.md), [compatibility evidence](references/compatibility.md) and [source/attribution notes](references/upstream-review.md). Original content is [MIT licensed](LICENSE); optional external sources retain their own terms.

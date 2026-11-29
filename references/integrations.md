@@ -10,6 +10,12 @@ Use only a host-supported permitted explicit invocation/handoff. If model invoca
 
 ## Linear
 
+At planning time, resolve the project's tracking choice even if the user has never mentioned a tracker. Reuse an established choice, including a decision to keep tasks locally. If the choice is open and matters for this phase, briefly offer Linear and the existing local plan or conversation. Resolve the team/project before writing. Where the target or scope is unclear, show the proposed tasks and ask once for the missing decision or bounded permission.
+
+For each approved phase using Linear, inspect existing issues, link matching tasks, create the missing covered issues and retain their observed references before starting the work that depends on them. Keep later phases at roadmap level until their requirements are ready. During execution update authorized progress, blockers and verification evidence on the same tasks. At phase completion reconcile their status with the actual outcome and the transitions the user authorized.
+
+If remote issues are a required prerequisite and the service or permission is unavailable, show the portable drafts and identify the affected work as blocked. Ask for the missing access or an explicit change to the tracking requirement. Once the user accepts local tracking, reuse the same tasks there. When no remote prerequisite exists, continue authorized work using the agreed local or conversational plan.
+
 Use available host tools, no hardcoded API client or mandatory runtime. Establish workspace/team/project; inspect related existing issues; prepare bounded tasks, acceptance and dependencies; establish create/update scope; then mutate only covered records. Preserve existing content/IDs and link matching issues or update only approved fields. Search/permission failure is not proof that no issue exists.
 
 Each task keeps initiative reference, approved plan, stable task reference, scope, acceptance and dependencies, plus actual ID/URL only after observed creation. Include stable task reference in a supported searchable field such as the body. Do not silently alter existing projects/status/assignees or close issues under create permission.

@@ -3,7 +3,7 @@ name: presidential-governance
 description: Guide an explicitly requested project governance workflow from discovery and requirements through scoped approval, implementation, architectural integration, verification, and delivery. Use for sustained project governance or an explicit invocation, not incidental planning questions or discussion of the skill.
 license: MIT
 metadata:
-  version: "1.1.0-preview.4"
+  version: "1.1.0-preview.5"
 ---
 
 # Presidential Governance
@@ -32,13 +32,15 @@ On resume, use the compact checkpoint in [records and authorization](references/
 
 ## Route the journey
 
+On a project request, lead the user through the [stage handoffs](references/workflow.md#lead-the-project-through-each-phase). Start at the earliest unmet outcome in scope. Produce the next ready, authorized result in the current interaction. Ask the user for a decision when their answer changes what you can safely deliver.
+
 1. Discover context → focused requirements interview → approved decision documentation using [discovery and decisions](references/discovery-and-decisions.md).
 2. Inspect ownership/contracts/consumers → proportional impact check or Integration Map → versioned plan using [architecture and planning](references/architecture-and-planning.md) and [plan template](assets/plan-template.md).
 3. Establish explicit scoped approval → prepare issues or portable drafts → establish execution mandate using [records and authorization](references/records-and-authorization.md) and [integrations](references/integrations.md).
 4. Pass the mandatory readiness gate, then implement directly or delegate only when authorized. Preserve CAI; assess deviations before dependent work. Use [delegation brief](assets/delegation-brief-template.md) where applicable.
 5. Review new and affected behavior → verify evidence → reconcile documentation → delivery decisions → truthful report using [verification and delivery](references/verification-and-delivery.md) and [completion template](assets/completion-report-template.md).
 
-Stages may be shortened, combined, or marked not applicable with reasons; permission boundaries and factual distinctions remain. If a capability is unavailable, use the documented fallback or identify the affected blocker. Core work requires no Git, Linear, scripts, or other skill.
+Combine steps when the same evidence satisfies their outcomes. Before affected implementation, account for the current phase's tasks in the agreed tracking system. Use the [Linear handoff](references/integrations.md#linear) when adopted. Core use also supports the project's local plan or conversational task list.
 
 ## Optional resources
 

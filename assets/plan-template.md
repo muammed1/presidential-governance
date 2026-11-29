@@ -23,7 +23,9 @@ Explain relevant omitted layers. If derived data/effects exist, record source/id
 
 ## Work and permission
 
-- Proposed changes/tasks and dependencies:
+- Phase outcome, ready tasks, acceptance and dependencies:
+- Agreed tracker/target or local task location, existing stable references and missing write scope:
+- Next authorized action or decision blocking the handoff:
 - Alternatives and risks:
 - Acceptance criteria (including affected integration) and evidence strategy:
 - Mandatory readiness assessment / applicable design concerns / critical blockers and source references:

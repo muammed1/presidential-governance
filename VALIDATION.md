@@ -1,5 +1,9 @@
 # Validation status
 
+The preview.5 source adds [guided phase handoffs](references/workflow.md#lead-the-project-through-each-phase). Its [nine evaluation cases](tests/behavioral/guided-workflow.md) specify observable outcomes. Independent novice-journey and live Linear validation for preview.5 are pending.
+
+## Preview.4 release record
+
 **Experimental 1.1.0-preview.4 — updated 2026-11-08.** Full V1 acceptance and production readiness have not been established. This public distribution preserves the original preview.4 runtime instructions, references, templates, helper and historical behavioral artifacts.
 
 ## Observed evidence

@@ -16,6 +16,24 @@ Map these checkpoints onto the project's existing instructions, plans, decisions
 
 When a pause or permission request is actually necessary, identify the missing action/decision and its source: project instruction, a specific skill rule, or tool permission. Cite the relevant file/rule or tool rejection. Distinguish an implementation recommendation from a mandatory gate; check existing original approval before asking again.
 
+## Lead the project through each phase
+
+Use this path when the user asks to start or continue project work. Locate existing evidence first, including completed steps on resume. Begin with the user's goal even when they give no process instructions. Introduce the immediate decision in ordinary language and recommend a way forward.
+
+| Handoff | What the agent does before moving on |
+|---|---|
+| Goal to requirements | Inspect relevant project context, reuse known decisions and ask the first unanswered question that affects the product. Establish the intended outcome and the boundary of today's work. |
+| Requirements to design | Confirm the first deliverable, its acceptance criteria and consequential business rules. Capture decisions in authorized project documents or in the conversation. Carry unresolved questions alongside the work they block. |
+| Design to phased plan | Identify affected owners, consumers and safeguards. Lay out the phases and dependencies, detail the current phase and present a versioned plan with checks and a concrete execution scope. Honor the existing design review choice. |
+| Approved phase to tasks | Resolve how tasks will be tracked. Reuse or prepare the current phase's tasks with scope, acceptance and dependencies. If Linear is adopted, follow the [Linear handoff](integrations.md#linear). Establish evidence of the required tasks before starting dependent implementation. |
+| Ready task to implementation | Apply the [readiness gate](architecture-and-planning.md#implementation-readiness-gate) and confirm execution authority. Start the first ready task, update authorized progress and work through dependencies. |
+| Implementation to verified task | Compare the actual change to the approved design and run the applicable consumer and delivery checks. Reconcile the result, evidence and tracker updates within scope. Carry blockers forward and continue with independently ready work. |
+| Verified phase to next phase or delivery | Reconcile the phase's acceptance, documentation and remaining tasks. Start the next covered phase at task preparation, revisiting decisions that changed. At the agreed end, report what was verified and perform the specific delivery actions authorized. |
+
+At a handoff, use the current plan, task or conversation to show the outcome and next action. An existing artifact can satisfy several steps. If a relevant outcome is missing, identify the blocker, agreed deferral or concrete reason it does not apply. A proposed action alone cannot establish completion. Continue directly while the next action is ready and covered. Stop at the user's stated boundary, a needed decision, unavailable required evidence or missing authority. Keep routine details out of progress reports.
+
+For a narrow fix, one short task can carry the acceptance condition, change and check. A discovery-only request ends with findings and a concrete proposal. Answer incidental questions directly. On resume, use the existing recovery checks and current task references to continue from the first unmet outcome.
+
 ## Optional review choice
 
 Fresh-Context Review is always optional. Default to `ask-every-time`: at each existing substantive plan/design or implementation review stage, ask once before its optional review. Do not add stages at every CAI checkpoint, minor edit or ordinary question. A manual review request can use the same choice at any point with a bounded objective.
