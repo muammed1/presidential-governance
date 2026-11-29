@@ -10,6 +10,8 @@ Do not automatically install, authenticate, modify config/docs, create records/b
 
 Report briefly: mode, relevant conventions, available capabilities/limitations, blocking ambiguity, next permitted action. Reuse valid preferences on subsequent use and inspect changes. Persist preferences only in authorized storage. Optional roles/titles/language/formality need no upfront interview. Do not ask for country, political structure, credentials or model preferences.
 
+For a new project, lead the user from the stated goal to the first deliverable and its acceptance criteria. Reuse any existing tracking choice and resolve an open choice when converting the plan into phase tasks. See the [project handoffs](workflow.md#lead-the-project-through-each-phase).
+
 ## Requirements interview
 
 Read existing accepted answers before asking. Ask only unresolved questions that can materially change scope, design, acceptance or authority; one significant question at a time, grouping related questions where useful. Offer a recommendation and reason, distinguish it from accepted requirements, and wait for business decisions that gate dependent work. Look up accessible environmental facts. Documented routine defaults may guide implementation; they cannot decide open business questions or contradict approvals.

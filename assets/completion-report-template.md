@@ -19,6 +19,7 @@ Use a short paragraph or a few bullets:
 - Optional review choice/outcome when relevant, actual reviewer count/remits/context limits, and consolidated findings; distinguish skipped/pending/unverified from performed independent review.
 - Relevant documentation reconciliation and supersession.
 - Delivery/operational operations actually covered, performed or blocked, each distinguished truthfully.
-- Required remaining work and next permitted action; useful learning without duplicating decisions.
+- Phase tasks and verification references reconciled with their actual status.
+- Next ready task/phase within scope, or the specific decision needed to proceed.
 
 Do not claim required integration succeeded because feature-only tests passed. Presidential presentation can use an executive briefing with recommendation/impact/decision where needed; it does not require longer output or repeated titles.

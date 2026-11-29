@@ -47,6 +47,8 @@ Inspect permission separately for commit, push, PR, merge, migration, environmen
 
 ## Final reconciliation and reporting
 
+Reconcile each required current-phase task with its acceptance evidence, open blockers and authorized tracker status. When the next phase is covered and ready, return to [phase task preparation](workflow.md#lead-the-project-through-each-phase) and proceed. If the mandate ends here, report the next concrete decision.
+
 Use the compact path in [completion template](../assets/completion-report-template.md) for lightweight work: outcome/change, relevant impact, evidence/limits and any blocker or next step. Include expanded architectural reconciliation, documentation/delivery states and learning only where relevant or project-required. Do not enumerate unused operations or produce empty sections. Distinguish deferred optional improvements from unresolved required acceptance; optional work does not silently become a release gate.
 
 Do not equate all deliverables with full product DoD. A package without independent real-host behavioral evaluation is a preview. Claim completion only for the boundary with evidence; preserve unresolved required gates and truthful work state.

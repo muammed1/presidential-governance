@@ -1,5 +1,9 @@
 # Capability evidence and release gate
 
+**1.1.0-preview.5** introduces agent-led phase handoffs. The [guided workflow cases](../tests/behavioral/guided-workflow.md) specify observable acceptance. Independent novice journeys and live Linear acceptance for this revision are pending.
+
+## Historical preview.4 baseline
+
 Distribution: **1.1.0-preview.4**. Status: **preview; new review-capability behavior unverified, formal full V1 baseline remains partial**. This version extends optional review selection/delegation and mandatory readiness/drift within existing owners. Ten [new briefs](../tests/behavioral/review-capabilities-cases.json) have zero observed runs; [status and limits](../tests/behavioral/review-capabilities-summary.json). Independent reviewers/evaluators were prohibited by the current mandate. No actual fresh-context dispatch, isolation or multi-review claim is made. The table and preview.3 observations below are historical, not current-policy behavioral passes. See the [evaluation rubric](../tests/behavioral/rubric.md).
 
 | Environment | Evaluated version | Capability | Evidence type | Result | Limitations |

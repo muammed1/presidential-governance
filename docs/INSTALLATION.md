@@ -1,6 +1,6 @@
 # Download and install
 
-This guide covers manual installation of **1.1.0-preview.4**, an experimental preview. See [validation limits](../VALIDATION.md) before relying on it. There is no package-manager dependency installation.
+For the guided workflow in **1.1.0-preview.5**, choose **Code → Download ZIP** on main. The versioned preview.4 download below contains the earlier skill. See [validation limits](../VALIDATION.md) before relying on it. There is no package-manager dependency installation.
 
 ## Get the files
 

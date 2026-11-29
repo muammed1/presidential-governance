@@ -56,6 +56,8 @@ For derived data/effects identify authoritative source, retained identity, owner
 
 ## Versioned plan
 
+Give each phase an outcome and prerequisites. Detail the ready phase into tasks with acceptance criteria. Before affected implementation, confirm evidence of task preparation using the [agreed tracking path](integrations.md#linear) alongside readiness and execution authority.
+
 Include objective/outcome; scope/exclusions; confirmed requirements/decisions; assumptions/open gates; impact check/map; decomposition/dependencies; risks; acceptance/evidence; documentation/operations; requested action scopes. Use a reviewable reference such as `plan-v001`. Preserve approved versions. A new version or explicit amendment records changes; do not silently rewrite the baseline.
 
 Keep the map with the plan, and final reconciliation with review evidence or the completion report. Use existing record plan/evidence/open-item references; CAI adds no fourth state dimension or separate architectural store.

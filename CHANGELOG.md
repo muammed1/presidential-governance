@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.0-preview.5
+
+Agents now guide active projects through phase outcomes, prepare approved phase tasks in the chosen tracker and continue with the next authorized action. The Linear handoff covers existing tasks, uncertain writes and required remote tasks when access is unavailable.
+
 ## 1.1.0-preview.4 — 2026-11-07
 
 - Added optional per-review `ask-every-time` A/B/C/D selection, qualitative token-cost explanation, explicit independent-dispatch approval and nonpersistent stage/task choices.
